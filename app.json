@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "502 Card Arena",
+    "slug": "502-card-arena",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#11151d" },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "502 Card Arena uses your local network to connect players in a room.",
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true }
+      }
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#11151d" },
+      "usesCleartextTraffic": true
+    }
+  }
+}
